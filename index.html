@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kathiravan Devendiran — Full-Stack Developer & IoT Engineer</title>
+  <meta name="description" content="B.E. CSE student, aspiring Full-Stack Developer specialising in Java, Web Development and IoT. Open for internships in 2025."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Floating Profile Picture for Shared Element Transition -->
+  <img id="floatingProfile" src="photo.png" alt="Kathiravan" class="floating-profile" />
+
+  <!-- ── NAV ─────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Work</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="resume.html" target="_blank" class="nav-cta">Resume →</a>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-glow-orb orb-1"></div>
+    <div class="hero-glow-orb orb-2"></div>
+    <div class="hero-bg-text" aria-hidden="true">KATH</div>
+
+    <div class="hero-left">
+      <div class="hero-tag-wrap">
+        <span class="hero-tag">
+          <span class="tag-dot"></span>
+          Available for Internships · 2025
+        </span>
+        <span class="hero-tag-loc">📍 Coimbatore, India</span>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="line-wrap"><span class="reveal-line">Kathiravan</span></span>
+        <span class="line-wrap"><span class="reveal-line delay-1">Devendir<em>an</em></span></span>
+      </h1>
+
+      <div class="hero-role-track">
+        <span class="role-prefix">I craft as a&nbsp;</span>
+        <div class="hero-roles">
+          <span class="role active">Full-Stack Developer</span>
+          <span class="role">Java Programmer</span>
+          <span class="role">IoT Engineer</span>
+          <span class="role">AI Enthusiast</span>
+        </div>
+      </div>
+
+      <p class="hero-sub">B.E. Computer Science student passionate about building tools that make life easier and more connected — from pixel-perfect frontends to intelligent backend systems.</p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-main">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://agrow-agency.vercel.app/" target="_blank" rel="noopener" class="btn-ghost">
+          Agrow Agency ↗
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hstat">
+          <span class="hstat-n">6<span class="hstat-plus">+</span></span>
+          <span class="hstat-l">Certifications</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-n">3</span>
+          <span class="hstat-l">Internships</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-n">2</span>
+          <span class="hstat-l">Live Projects</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-n">CSE</span>
+          <span class="hstat-l">B.E. Student</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <div class="photo-halo"></div>
+        <div class="photo-ring-1"></div>
+        <div class="photo-ring-2"></div>
+        <img src="photo.png" alt="Kathiravan Devendiran" class="hero-photo"/>
+        <div class="photo-badge badge-tl">
+          <span class="badge-icon">☕</span>
+          <span>Java Dev</span>
+        </div>
+        <div class="photo-badge badge-tr">
+          <span class="badge-icon">🛡️</span>
+          <span>Cybersecurity</span>
+        </div>
+        <div class="photo-badge badge-bl">
+          <span class="badge-icon">🤖</span>
+          <span>AI / ML</span>
+        </div>
+        <div class="photo-badge badge-br">
+          <span class="badge-icon">⚡</span>
+          <span>IoT Engineer</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">01 — About Me</span>
+        <h2 class="sec-title">Who I Am</h2>
+        <div class="sec-title-line"></div>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-photo-wrap stagger">
+          <img src="photo.png" alt="Kathiravan" class="about-img"/>
+          <div class="about-img-border"></div>
+          <div class="about-img-corner tl"></div>
+          <div class="about-img-corner br"></div>
+          <div class="about-location-pill">
+            <span>📍</span> Coimbatore, Tamil Nadu
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="about-philosophy stagger">
+            <span class="quote-mark">"</span>
+            <p>Passionate about using technology to build tools that make life easier and more connected.</p>
+          </div>
+
+          <p class="about-lead stagger">I'm a B.E. Computer Science &amp; Engineering student at <strong>Dhanalakshmi Srinivasan College of Engineering (Autonomous)</strong>, Coimbatore — with a strong foundation in Java, Data Structures, and Algorithms.</p>
+
+          <p class="about-body stagger">I bridge the gap between clean frontend layout design and functional backend logic. My academic journey is complemented by hands-on internships in web development and IoT, giving me both the technical depth and the problem-solving mindset to build real-world solutions.</p>
+
+          <p class="about-body stagger">Beyond the code, I hold certifications in Artificial Intelligence, Cybersecurity, Digital Marketing, and IoT — reflecting my drive to stay ahead across domains that are actively shaping the future.</p>
+
+          <div class="about-traits stagger">
+            <div class="trait">
+              <span class="trait-icon">🎯</span>
+              <div>
+                <strong>Goal-Oriented</strong>
+                <span>Focused on internship opportunities to grow fast</span>
+              </div>
+            </div>
+            <div class="trait">
+              <span class="trait-icon">🔧</span>
+              <div>
+                <strong>Builder Mindset</strong>
+                <span>From UI wireframes to IoT cloud pipelines</span>
+              </div>
+            </div>
+            <div class="trait">
+              <span class="trait-icon">📚</span>
+              <div>
+                <strong>Always Learning</strong>
+                <span>6+ certifications across cutting-edge domains</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-tags stagger">
+            <span class="atag">Java</span>
+            <span class="atag">JavaScript</span>
+            <span class="atag">Python</span>
+            <span class="atag">Full-Stack</span>
+            <span class="atag">DSA</span>
+            <span class="atag">Figma</span>
+            <span class="atag">IoT</span>
+            <span class="atag">AI Tools</span>
+            <span class="atag">Cybersecurity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ─────────────────────────────────── -->
+  <section class="section section-dark" id="experience">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">02 — Professional Work</span>
+        <h2 class="sec-title">Experience</h2>
+        <div class="sec-title-line"></div>
+      </div>
+
+      <div class="exp-shelf-container">
+        <div class="exp-shelf stagger">
+          <!-- Job 1: Fullstack Intern -->
+          <div class="exp-vcard" onclick="openExpLightbox('exp-1')">
+            <div class="exp-vcard-inner">
+              <div class="tl-badge tl-badge-current" style="position:absolute; top: 1rem; right: 1rem; padding: 0.2rem 0.6rem; font-size: 0.7rem;">Current</div>
+              <h3 class="exp-vcard-role">Fullstack Intern</h3>
+              <p class="exp-vcard-company">OneYes InfoTech Solutions</p>
+              <span class="exp-vcard-date">May 29 — Jun 15, 2026</span>
+            </div>
+            <div id="exp-1" style="display:none;">
+              <div class="tl-card" style="box-shadow: none; border: none; background: transparent; padding: 0;">
+                <div class="tl-header">
+                  <div>
+                    <h3 class="tl-role">Fullstack Intern</h3>
+                    <p class="tl-company">OneYes InfoTech Solutions</p>
+                    <p class="tl-meta">Onsite · Hands-on Experience · Chennai</p>
+                  </div>
+                  <div class="tl-type-tag tl-type-software" style="background: rgba(79, 142, 247, 0.1); color: var(--blue); border: 1px solid rgba(79, 142, 247, 0.2);">Full-Stack</div>
+                </div>
+                <ul class="tl-pts">
+                  <li>Working onsite to gain intensive, hands-on experience in full-stack web development.</li>
+                  <li>Collaborating directly with the team to build, troubleshoot, and deploy end-to-end features.</li>
+                </ul>
+                <div class="tl-chips" style="gap: .4rem;">
+                  <span style="background: rgba(79, 142, 247, 0.1); color: var(--blue); border: 1px solid rgba(79, 142, 247, 0.3);">Full-Stack</span>
+                  <span style="background: rgba(79, 142, 247, 0.1); color: var(--blue); border: 1px solid rgba(79, 142, 247, 0.3);">Hands-on</span>
+                  <span style="background: rgba(79, 142, 247, 0.1); color: var(--blue); border: 1px solid rgba(79, 142, 247, 0.3);">Onsite</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 2: Web Developer Intern -->
+          <div class="exp-vcard" onclick="openExpLightbox('exp-2')">
+            <div class="exp-vcard-inner">
+              <div class="tl-badge tl-badge-done" style="position:absolute; top: 1rem; right: 1rem; padding: 0.2rem 0.6rem; font-size: 0.7rem;">Completed</div>
+              <h3 class="exp-vcard-role">Web Developer Intern</h3>
+              <p class="exp-vcard-company">OneYes InfoTech Solutions</p>
+              <span class="exp-vcard-date">2025</span>
+            </div>
+            <div id="exp-2" style="display:none;">
+              <div class="tl-card" style="box-shadow: none; border: none; background: transparent; padding: 0;">
+                <div class="tl-header">
+                  <div>
+                    <h3 class="tl-role">Web Developer Intern</h3>
+                    <p class="tl-company">OneYes InfoTech Solutions</p>
+                    <p class="tl-meta">Hybrid · via Thozhil Platform · Chennai</p>
+                  </div>
+                  <div class="tl-type-tag">Front-End</div>
+                </div>
+                <ul class="tl-pts">
+                  <li>Completed a structured Web Developer internship program and earned a formal <strong>Certificate of Completion</strong>.</li>
+                  <li>Designed and built a clean, functional UI for a <strong>Restaurant POS System</strong>, taking the project from <strong>Figma (UI/UX)</strong> designs to a fully coded implementation using <strong>HTML5, CSS, and JS</strong>.</li>
+                  <li>Worked on real-world web development tasks, producing responsive, maintainable code ready for production deployment.</li>
+                </ul>
+                <div class="tl-highlight">
+                  <span class="highlight-label">Key Deliverable</span>
+                  <span class="highlight-val">Restaurant POS System (Figma, HTML5, CSS, JS)</span>
+                </div>
+                <div class="tl-chips">
+                  <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Figma</span><span>VS Code</span>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                  <a href="https://www.linkedin.com/posts/kathiravan-devendiran_2025internship-thozhil-oneyesinfotechsolutions-activity-7354065488911470592--KsO" target="_blank" rel="noopener" class="pj-cta" style="font-size: .8rem; padding: .5rem 1rem;">
+                    View Project on LinkedIn
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 3: IoT Intern -->
+          <div class="exp-vcard" onclick="openExpLightbox('exp-3')">
+            <div class="exp-vcard-inner">
+              <div class="tl-badge tl-badge-done" style="position:absolute; top: 1rem; right: 1rem; padding: 0.2rem 0.6rem; font-size: 0.7rem;">Completed</div>
+              <h3 class="exp-vcard-role">IoT Intern</h3>
+              <p class="exp-vcard-company">Corizo Edutech</p>
+              <span class="exp-vcard-date">Sep 2024 — Oct 2024</span>
+            </div>
+            <div id="exp-3" style="display:none;">
+              <div class="tl-card" style="box-shadow: none; border: none; background: transparent; padding: 0;">
+                <div class="tl-header">
+                  <div>
+                    <h3 class="tl-role">Internet of Things (IoT) Intern</h3>
+                    <p class="tl-company">Corizo Edutech Private Limited</p>
+                    <p class="tl-meta">Remote · In collaboration with IIT Bombay's Mood Indigo &amp; Robokits</p>
+                  </div>
+                  <div class="tl-type-tag tl-type-iot">IoT</div>
+                </div>
+                <ul class="tl-pts">
+                  <li>Explored embedded devices, sensors, and Python programming across multiple IoT application domains.</li>
+                  <li>Earned <strong>4 professional technology certifications</strong> across key engineering domains, culminating in a final IoT certification with Robokits.</li>
+                  <li>Applied real-world troubleshooting and project consistency under collaborative learning conditions backed by <strong>IIT Bombay</strong>.</li>
+                </ul>
+                <div class="tl-highlight tl-highlight-green">
+                  <span class="highlight-label">Achievement</span>
+                  <span class="highlight-val">4 Certifications earned across engineering domains</span>
+                </div>
+                <div class="tl-chips tl-chips-green">
+                  <span>Python</span><span>C</span><span>Embedded Devices</span><span>IoT Sensors</span><span>IIT Bombay</span>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                  <a href="https://credentials.corizo.in/credential/6cbcb719-98bf-4c48-938b-f43a8d882272?fb_ref=DDRwc2cVXk-Linkedin&utm_source=Linkedin&utm_medium=ShareButton&utm_campaign=GetSocial" target="_blank" rel="noopener" class="pj-cta" style="font-size: .8rem; padding: .5rem 1rem;">
+                    View Credentials
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+      <section class="section journey-section" id="journey">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">03 — My Path</span>
+        <h2 class="sec-title">Timeline Journey</h2>
+        <div class="sec-title-line"></div>
+        <p class="sec-sub">A chronological map of my academic genesis, internships, hackathons, and technical growth.</p>
+      </div>
+    </div>
+
+    <div class="journey-timeline">
+      <div class="journey-track">
+        <!-- Dynamic Curvy SVG Roadway -->
+        <svg class="journey-svg-road" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="roadGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="var(--orange)" />
+              <stop offset="50%" stop-color="var(--blue)" />
+              <stop offset="100%" stop-color="var(--green)" />
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+              <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Background Roadway Track -->
+          <path class="road-bg" d=""></path>
+          <!-- Dashed Center Divider Line -->
+          <path class="road-dash" d="" style="animation: dashMove 20s linear infinite;"></path>
+          <!-- Glowing Progress Fill Line -->
+          <path class="road-fill" id="roadFillPath" d="" filter="url(#glow)"></path>
+        </svg>
+
+        <!-- 1. Aug 22, 2024 (Left) -->
+          <div class="journey-item journey-item--left" data-category="edu">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">August 22, 2024</span>
+                <span class="j-tag j-tag-edu">Education</span>
+              </div>
+              <h3 class="j-title card-anim">Completed School &amp; Joined College</h3>
+              <p class="j-desc card-anim">Graduated school and commenced my Bachelor of Engineering (B.E.) program in Computer Science &amp; Engineering (CSE) at Dhanalakshmi Srinivasan College of Engineering (Autonomous), Coimbatore, Tamil Nadu.</p>
+              <div class="j-meta card-anim">
+                <span>🏫 Dhanalakshmi Srinivasan</span>
+                <span>📍 Coimbatore, TN</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">01</div>
+              <span class="journey-year">2024</span>
+            </div>
+          </div>
+
+          <!-- 2. Sep – Oct 2024 (Right) -->
+          <div class="journey-item journey-item--right" data-category="course">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">September – October 2024</span>
+                <span class="j-tag j-tag-course">Course &amp; Intern</span>
+              </div>
+              <h3 class="j-title card-anim">IoT Internship &amp; Course Program</h3>
+              <p class="j-desc card-anim">Enrolled during the first semester of my first year out of personal interest. Completed a paid IoT internship and course with Corizo Edutech in collaboration with IIT Bombay's Mood Indigo and Robokits, earning 4 professional certifications in embedded devices and Python applications.</p>
+              <div class="j-meta card-anim">
+                <span>⚡ Corizo × IIT Bombay × Robokits</span>
+                <span>📜 4 Certs (in Gallery)</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">02</div>
+              <span class="journey-year">2024</span>
+            </div>
+          </div>
+
+          <!-- 3. Mid 2025 (Left) -->
+          <div class="journey-item journey-item--left" data-category="event">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">First Year, 2nd Semester</span>
+                <span class="j-tag j-tag-event">Hackathon</span>
+              </div>
+              <h3 class="j-title card-anim">Won College Hackathon</h3>
+              <p class="j-desc card-anim">Won the technical hackathon conducted at my college. This victory proved my problem-solving capabilities under pressure, securing me an offer for my first professional web developer internship.</p>
+              <div class="j-meta card-anim">
+                <span>🏆 College Hackathon Winner</span>
+                <span>📍 DSCE Campus</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">03</div>
+              <span class="journey-year">2025</span>
+            </div>
+          </div>
+
+          <!-- 4. July 2025 (Right) -->
+          <div class="journey-item journey-item--right" data-category="intern">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">July 2025</span>
+                <span class="j-tag j-tag-intern">Internship</span>
+              </div>
+              <h3 class="j-title card-anim">Web Developer Intern (Oneyes)</h3>
+              <p class="j-desc card-anim">Completed a free hybrid web developer internship offered as a reward for my hackathon win, accessed via the Thozhil platform. Designed and built the user interface for a Restaurant POS System, translating Figma designs into responsive HTML, CSS, and JS code.</p>
+              <div class="j-meta card-anim">
+                <span>🏢 OneYes InfoTech Solutions</span>
+                <span>📜 Thozhil &amp; Oneyes Certs</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">04</div>
+              <span class="journey-year">2025</span>
+            </div>
+          </div>
+
+          <!-- 5. August 2025 (Left) -->
+          <div class="journey-item journey-item--left" data-category="course">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">August 2025 (3rd Sem)</span>
+                <span class="j-tag j-tag-course">Training</span>
+              </div>
+              <h3 class="j-title card-anim">Digital Marketing Training</h3>
+              <p class="j-desc card-anim">Attended a digital marketing course provided by the college. Gained certified training in SEO, strategy, and campaign growth tactics, expanding my perspective beyond engineering into product growth.</p>
+              <div class="j-meta card-anim">
+                <span>📈 Skypark ITech IT Solutions</span>
+                <span>📜 Marketing Cert (in Gallery)</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">05</div>
+              <span class="journey-year">2025</span>
+            </div>
+          </div>
+
+          <!-- 6. Late 2025 – Early 2026 (Right) -->
+          <div class="journey-item journey-item--right" data-category="event">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">Late 2025 – Early 2026</span>
+                <span class="j-tag j-tag-event">Conferences</span>
+              </div>
+              <h3 class="j-title card-anim">Workshops &amp; Conferences</h3>
+              <p class="j-desc card-anim">Participated in workshops and conferences to sharpen my skills. Organizer for the College National Conference, participant in the SNS National Conference, and attendee of Fullstack and Gen AI hands-on workshops. Completed cybersecurity certification during this phase.</p>
+              <div class="j-meta card-anim">
+                <span>🏛️ SNS / Dhanalakshmi Srinivasan</span>
+                <span>📜 5 Certs (in Gallery)</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">06</div>
+              <span class="journey-year">2026</span>
+            </div>
+          </div>
+
+          <!-- 7. May 2026 – Present (Left) -->
+          <div class="journey-item journey-item--left" data-category="intern">
+            <div class="journey-card">
+              <div class="journey-connector"></div>
+              <div class="journey-card-header card-anim">
+                <span class="j-date" style="font-size:0.82rem; color:var(--orange); font-weight:500;">May 29, 2026 – Present</span>
+                <span class="j-tag j-tag-intern">Onsite Intern</span>
+              </div>
+              <h3 class="j-title card-anim">Fullstack Intern (OneYes)</h3>
+              <p class="j-desc card-anim">Currently working onsite in Chennai. Gaining intensive, hands-on experience in full-stack web development, learning fullstack workflows, and collaborating on building, troubleshooting, and deploying end-to-end features.</p>
+              <div class="j-meta card-anim">
+                <span>🏢 OneYes InfoTech Solutions</span>
+                <span>📍 Chennai, TN (Onsite)</span>
+              </div>
+            </div>
+            <div class="journey-marker">
+              <div class="journey-dot">07</div>
+              <span class="journey-year">2026</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+  </section>
+
+  <!-- ── PROJECTS ─────────────────────────────────────── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">04 — Built Projects</span>
+        <h2 class="sec-title">What I've Built</h2>
+        <div class="sec-title-line"></div>
+        <p class="sec-sub">Real projects. Real deployments. Built from scratch with intent.</p>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="pj-grid">
+
+        <!-- Card 001 — Agrow -->
+        <article class="pj-card stagger" id="proj-agrow" data-project="agrow">
+          <div class="pj-card__glass-border"></div>
+          <div class="pj-card__glow"></div>
+
+          <header class="pj-card__header">
+            <span class="pj-num">001</span>
+            <div class="pj-card__header-right">
+              <span class="pj-live-badge">
+                <span class="pj-live-dot"></span> Live
+              </span>
+              <a href="https://agree-ai-zeta.vercel.app/index.html" target="_blank" rel="noopener" class="pj-icon-link" aria-label="Open live site">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </header>
+
+          <div class="pj-card__body pj-card__body--single">
+            <h3 class="pj-title">Agrow Ecosystem</h3>
+            <p class="pj-role">Platform & Freelance Agency</p>
+            <p class="pj-desc">A dual-faceted digital project. What started as an agricultural IoT platform has expanded to include a dedicated digital agency for freelance solutions.</p>
+
+            <div class="pj-tech-row">
+              <span class="pj-badge pj-badge--html">HTML5</span>
+              <span class="pj-badge pj-badge--css">CSS3</span>
+              <span class="pj-badge pj-badge--js">JavaScript</span>
+              <span class="pj-badge pj-badge--py">Python</span>
+              <span class="pj-badge pj-badge--vercel">Vercel</span>
+            </div>
+            
+            <button class="pj-toggle-btn" onclick="toggleProject('proj-agrow')">View Details ▼</button>
+
+            <!-- Collapsible Details Wrapper -->
+            <div class="pj-details-wrapper">
+              <div class="pj-details-inner">
+                
+                <div class="pj-ecosystem-split" style="margin-top: 1.5rem; margin-bottom: 2rem;">
+                   <div class="pj-eco-card">
+                      <h4 class="pj-eco-title">1) Agrow AI</h4>
+                      <p class="pj-eco-desc">An active web platform featuring IoT sensor dashboards and live market data.</p>
+                      <a href="https://agree-ai-zeta.vercel.app/index.html" target="_blank" rel="noopener" class="pj-cta" style="width:100%; justify-content:center;">
+                        View AI Platform
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                      </a>
+                   </div>
+                   
+                   <div class="pj-eco-card">
+                      <h4 class="pj-eco-title">2) Agrow Agency</h4>
+                      <p class="pj-eco-desc">The personal freelance branch, specializing in modern web experiences.</p>
+                      <a href="https://agrow-agency.vercel.app/" target="_blank" rel="noopener" class="pj-cta pj-cta--outline" style="width:100%; justify-content:center;">
+                        View Agency
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                      </a>
+                   </div>
+                </div>
+
+                <!-- Browser mockup -->
+                <div class="pj-browser">
+                  <div class="pj-browser__bar">
+                    <div class="pj-browser__dots">
+                      <span style="background:#ff5f57"></span>
+                      <span style="background:#febc2e"></span>
+                      <span style="background:#28c840"></span>
+                    </div>
+                    <div class="pj-browser__url">agree-ai-zeta.vercel.app</div>
+                  </div>
+                  <div class="pj-browser__body">
+                    <div class="pj-browser__topbar">
+                      <span>🌾 Agrow</span>
+                      <span class="pj-browser__nav">Dashboard · Market</span>
+                    </div>
+                    <div class="pj-browser__stats">
+                      <div class="pj-bstat pj-bstat--blue">
+                        <div class="pj-bstat__val">72%</div>
+                        <div class="pj-bstat__label">Soil Moisture</div>
+                        <div class="pj-bstat__bar"><div style="width:72%"></div></div>
+                      </div>
+                      <div class="pj-bstat pj-bstat--orange">
+                        <div class="pj-bstat__val">28°C</div>
+                        <div class="pj-bstat__label">Temperature</div>
+                        <div class="pj-bstat__bar"><div style="width:55%"></div></div>
+                      </div>
+                    </div>
+                    <div class="pj-browser__chart">
+                      <div class="pj-chart__label">Weekly Crop Health</div>
+                      <div class="pj-chart__bars" id="mockChartBars">
+                        <div style="height:60%"></div>
+                        <div style="height:75%"></div>
+                        <div style="height:55%"></div>
+                        <div style="height:88%"></div>
+                        <div style="height:70%"></div>
+                        <div style="height:92%"></div>
+                        <div style="height:80%"></div>
+                      </div>
+                    </div>
+                    <div class="pj-browser__market">
+                      <span>Market Rate</span>
+                      <span class="pj-market-val">₹ 2,840 / qtl ↑</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 002 — Portfolio Builder -->
+        <article class="pj-card stagger" id="proj-builder" data-project="portfolio-builder">
+          <div class="pj-card__glass-border"></div>
+          <div class="pj-card__glow pj-card__glow--purple"></div>
+
+          <header class="pj-card__header">
+            <span class="pj-num">002</span>
+            <div class="pj-card__header-right">
+              <span class="pj-tag-solo">Solo Dev</span>
+            </div>
+          </header>
+
+          <div class="pj-card__body pj-card__body--single">
+            <div class="pj-card__icon-wrap">🛠️</div>
+            <h3 class="pj-title">Portfolio Builder</h3>
+            <p class="pj-role">Interactive Utility Tool</p>
+            <p class="pj-desc">An intuitive utility that empowers everyday users to build and customise their personal portfolios smoothly — merging aesthetic UI principles with robust frontend functionality.</p>
+            
+            <div class="pj-tech-row">
+              <span class="pj-badge pj-badge--js">JavaScript</span>
+              <span class="pj-badge pj-badge--html">HTML5</span>
+              <span class="pj-badge pj-badge--css">CSS3</span>
+              <span class="pj-badge pj-badge--figma">UI/UX</span>
+            </div>
+
+            <button class="pj-toggle-btn" onclick="toggleProject('proj-builder')">View Details ▼</button>
+
+            <!-- Collapsible Details Wrapper -->
+            <div class="pj-details-wrapper">
+              <div class="pj-details-inner" style="padding-top: 1.5rem;">
+                <ul class="pj-pts">
+                  <li>Drag-and-drop section management for non-technical users</li>
+                  <li>Real-time preview as content is edited</li>
+                  <li>Demonstrates translating complex UX flows into simple interfaces</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────────── -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">05 — Technical Stack</span>
+        <h2 class="sec-title">Skills &amp; Tools</h2>
+        <div class="sec-title-line"></div>
+        <p class="sec-sub">Built across languages, platforms, and hardware — not just the browser.</p>
+      </div>
+
+      <!-- Circular meters row -->
+      <div class="sk-meters stagger">
+        <div class="sk-meter-wrap">
+          <div class="sk-meter" data-pct="82">
+            <svg class="sk-ring" viewBox="0 0 80 80">
+              <circle class="sk-ring__track" cx="40" cy="40" r="34"/>
+              <circle class="sk-ring__fill sk-ring__fill--orange" cx="40" cy="40" r="34" data-pct="82"/>
+            </svg>
+            <div class="sk-meter__center">
+              <span class="sk-meter__pct">82<span>%</span></span>
+            </div>
+          </div>
+          <span class="sk-meter__name">Java</span>
+          <span class="sk-meter__sub">Primary</span>
+        </div>
+        <div class="sk-meter-wrap">
+          <div class="sk-meter" data-pct="85">
+            <svg class="sk-ring" viewBox="0 0 80 80">
+              <circle class="sk-ring__track" cx="40" cy="40" r="34"/>
+              <circle class="sk-ring__fill sk-ring__fill--orange" cx="40" cy="40" r="34" data-pct="85"/>
+            </svg>
+            <div class="sk-meter__center">
+              <span class="sk-meter__pct">85<span>%</span></span>
+            </div>
+          </div>
+          <span class="sk-meter__name">HTML/CSS</span>
+          <span class="sk-meter__sub">Web</span>
+        </div>
+        <div class="sk-meter-wrap">
+          <div class="sk-meter" data-pct="78">
+            <svg class="sk-ring" viewBox="0 0 80 80">
+              <circle class="sk-ring__track" cx="40" cy="40" r="34"/>
+              <circle class="sk-ring__fill sk-ring__fill--blue" cx="40" cy="40" r="34" data-pct="78"/>
+            </svg>
+            <div class="sk-meter__center">
+              <span class="sk-meter__pct">78<span>%</span></span>
+            </div>
+          </div>
+          <span class="sk-meter__name">JavaScript</span>
+          <span class="sk-meter__sub">Web / Logic</span>
+        </div>
+        <div class="sk-meter-wrap">
+          <div class="sk-meter" data-pct="74">
+            <svg class="sk-ring" viewBox="0 0 80 80">
+              <circle class="sk-ring__track" cx="40" cy="40" r="34"/>
+              <circle class="sk-ring__fill sk-ring__fill--purple" cx="40" cy="40" r="34" data-pct="74"/>
+            </svg>
+            <div class="sk-meter__center">
+              <span class="sk-meter__pct">74<span>%</span></span>
+            </div>
+          </div>
+          <span class="sk-meter__name">Figma</span>
+          <span class="sk-meter__sub">UI/UX</span>
+        </div>
+        <div class="sk-meter-wrap">
+          <div class="sk-meter" data-pct="72">
+            <svg class="sk-ring" viewBox="0 0 80 80">
+              <circle class="sk-ring__track" cx="40" cy="40" r="34"/>
+              <circle class="sk-ring__fill sk-ring__fill--blue" cx="40" cy="40" r="34" data-pct="72"/>
+            </svg>
+            <div class="sk-meter__center">
+              <span class="sk-meter__pct">72<span>%</span></span>
+            </div>
+          </div>
+          <span class="sk-meter__name">Python</span>
+          <span class="sk-meter__sub">Scripting</span>
+        </div>
+        <div class="sk-meter-wrap">
+          <div class="sk-meter" data-pct="70">
+            <svg class="sk-ring" viewBox="0 0 80 80">
+              <circle class="sk-ring__track" cx="40" cy="40" r="34"/>
+              <circle class="sk-ring__fill sk-ring__fill--green" cx="40" cy="40" r="34" data-pct="70"/>
+            </svg>
+            <div class="sk-meter__center">
+              <span class="sk-meter__pct">70<span>%</span></span>
+            </div>
+          </div>
+          <span class="sk-meter__name">IoT</span>
+          <span class="sk-meter__sub">Embedded</span>
+        </div>
+      </div>
+
+      <!-- Category cards grid -->
+      <div class="sk-cats">
+
+        <div class="sk-cat stagger sk-cat--highlight">
+          <div class="sk-cat__icon">☕</div>
+          <div class="sk-cat__content">
+            <h4 class="sk-cat__title">Core Languages</h4>
+            <p class="sk-cat__desc">Primary: Java &nbsp;·&nbsp; Others: JavaScript, Python</p>
+            <div class="sk-cat__pills">
+              <span class="skp skp--orange skp--lg">Java <span class="skp-pct">82%</span></span>
+              <span class="skp skp--blue">JavaScript <span class="skp-pct">78%</span></span>
+              <span class="skp skp--blue">Python <span class="skp-pct">72%</span></span>
+            </div>
+          </div>
+          <div class="sk-cat__glow"></div>
+        </div>
+
+        <div class="sk-cat stagger">
+          <div class="sk-cat__icon">&lt;/&gt;</div>
+          <div class="sk-cat__content">
+            <h4 class="sk-cat__title">Web Development</h4>
+            <p class="sk-cat__desc">Frontend-first, responsive, semantic</p>
+            <div class="sk-cat__pills">
+              <span class="skp">HTML5</span>
+              <span class="skp">CSS3</span>
+              <span class="skp">Responsive Design</span>
+              <span class="skp">DOM Manipulation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-cat stagger">
+          <div class="sk-cat__icon">✦</div>
+          <div class="sk-cat__content">
+            <h4 class="sk-cat__title">Design &amp; UI/UX</h4>
+            <p class="sk-cat__desc">Wireframes to high-fidelity prototypes</p>
+            <div class="sk-cat__pills">
+              <span class="skp skp--purple">Figma</span>
+              <span class="skp skp--purple">Wireframing</span>
+              <span class="skp skp--purple">Prototyping</span>
+              <span class="skp skp--purple">UX Design (UED)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-cat stagger">
+          <div class="sk-cat__icon">⚡</div>
+          <div class="sk-cat__content">
+            <h4 class="sk-cat__title">IoT &amp; Embedded Systems</h4>
+            <p class="sk-cat__desc">Sensor → Cloud pipelines &amp; microcontrollers</p>
+            <div class="sk-cat__pills">
+              <span class="skp skp--green">Microcontrollers</span>
+              <span class="skp skp--green">Sensor Integration</span>
+              <span class="skp skp--green">Data Telemetry</span>
+              <span class="skp skp--green">Signal Interfacing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-cat stagger">
+          <div class="sk-cat__icon">🧠</div>
+          <div class="sk-cat__content">
+            <h4 class="sk-cat__title">Core Concepts</h4>
+            <p class="sk-cat__desc">Theory that supports the practice</p>
+            <div class="sk-cat__pills">
+              <span class="skp">DSA</span>
+              <span class="skp">Secure Coding</span>
+              <span class="skp">Cybersecurity</span>
+              <span class="skp">Digital Marketing</span>
+              <span class="skp">AI Tools</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-cat stagger">
+          <div class="sk-cat__icon">🛠</div>
+          <div class="sk-cat__content">
+            <h4 class="sk-cat__title">Developer Tools</h4>
+            <p class="sk-cat__desc">Daily-use toolchain</p>
+            <div class="sk-cat__pills">
+              <span class="skp">VS Code</span>
+              <span class="skp">Git &amp; GitHub</span>
+              <span class="skp">Vercel</span>
+              <span class="skp">CLI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="sk-footer-note stagger">
+        Currently deepening DSA with Java and exploring full-stack patterns — every project teaches something new.
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ─────────────────────────────── -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">06 — Education &amp; Credentials</span>
+        <h2 class="sec-title">Certifications</h2>
+        <div class="sec-title-line"></div>
+        <p class="sec-sub">Every certificate represents a domain I actively chose to learn — not just coursework.</p>
+      </div>
+
+      <!-- Education Banner -->
+      <div class="cr-edu stagger">
+        <div class="cr-edu__stripe"></div>
+        <div class="cr-edu__icon">🎓</div>
+        <div class="cr-edu__info">
+          <span class="cr-edu__status">
+            <span class="cr-edu__status-dot"></span> Currently Pursuing
+          </span>
+          <h3 class="cr-edu__deg">B.E. — Computer Science &amp; Engineering</h3>
+          <p class="cr-edu__inst">Dhanalakshmi Srinivasan College of Engineering (Autonomous)</p>
+          <p class="cr-edu__place">Coimbatore, Tamil Nadu, India</p>
+        </div>
+        <div class="cr-edu__meta">
+          <div class="cr-edu__year">2024 – 2028</div>
+          <div class="cr-edu__tags">
+            <span>Java Core</span>
+            <span>DSA</span>
+            <span>Algorithms</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ── CERTIFICATE GALLERY — LIBRARY SHELF ── -->
+      <div class="cert-shelf-section stagger">
+        <div class="cert-shelf-header">
+          <h3 class="cert-shelf-title">📜 Certificate Gallery</h3>
+          <p class="cert-shelf-sub">Click on any certificate to view the full document</p>
+        </div>
+
+        <!-- Internship Certificates Shelf -->
+        <h4 class="shelf-category-title">Internship Certificates</h4>
+        <div class="cert-shelf">
+          <div class="shelf-row">
+            <div class="shelf-book" data-cert="certificates/thozhil.png" data-label="Thozhil Platform">
+              <div class="book-spine" style="--spine-color: #00e676"></div>
+              <div class="book-cover">
+                <div class="book-icon">💼</div>
+                <span class="book-title">Thozhil</span>
+                <span class="book-issuer">Platform Certificate</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/oneyesinfo.png" data-label="OneYes InfoTech">
+              <div class="book-spine" style="--spine-color: #2dd4bf"></div>
+              <div class="book-cover">
+                <div class="book-icon">🏢</div>
+                <span class="book-title">OneYes InfoTech</span>
+                <span class="book-issuer">Internship Certificate</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+          </div>
+          <div class="shelf-plank"></div>
+          <div class="shelf-plank-shadow"></div>
+        </div>
+
+        <!-- Course Certificates Shelf -->
+        <h4 class="shelf-category-title">Course Certificates</h4>
+        <div class="cert-shelf">
+          <div class="shelf-row">
+            <div class="shelf-book" data-cert="certificates/webdev.png" data-label="Web Development">
+              <div class="book-spine" style="--spine-color: #4f8ef7"></div>
+              <div class="book-cover">
+                <div class="book-icon">🌐</div>
+                <span class="book-title">Web Development</span>
+                <span class="book-issuer">Corizo Edutech</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/iot.jpeg" data-label="IoT Training">
+              <div class="book-spine" style="--spine-color: #ff6b35"></div>
+              <div class="book-cover">
+                <div class="book-icon">⚡</div>
+                <span class="book-title">IoT</span>
+                <span class="book-issuer">Corizo × Robokits</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/cybersecurity.png" data-label="Cybersecurity">
+              <div class="book-spine" style="--spine-color: #f87171"></div>
+              <div class="book-cover">
+                <div class="book-icon">🛡️</div>
+                <span class="book-title">Cybersecurity</span>
+                <span class="book-issuer">Corizo Edutech</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/ai.jpg" data-label="Artificial Intelligence">
+              <div class="book-spine" style="--spine-color: #c084fc"></div>
+              <div class="book-cover">
+                <div class="book-icon">🧠</div>
+                <span class="book-title">Artificial Intelligence</span>
+                <span class="book-issuer">Corizo Edutech</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/digital_marketing.jpg" data-label="Digital Marketing">
+              <div class="book-spine" style="--spine-color: #ec4899"></div>
+              <div class="book-cover">
+                <div class="book-icon">📈</div>
+                <span class="book-title">Digital Marketing</span>
+                <span class="book-issuer">Certificate</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+          </div>
+          <div class="shelf-plank"></div>
+          <div class="shelf-plank-shadow"></div>
+        </div>
+
+        <!-- Conferences & Workshops Shelf -->
+        <h4 class="shelf-category-title">Conferences & Workshops</h4>
+        <div class="cert-shelf">
+          <div class="shelf-row">
+            <div class="shelf-book" data-cert="certificates/sns_conference.jpg" data-label="SNS National Conference">
+              <div class="book-spine" style="--spine-color: #f59e0b"></div>
+              <div class="book-cover">
+                <div class="book-icon">🎤</div>
+                <span class="book-title">SNS Conference</span>
+                <span class="book-issuer">Participant</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/college_conference.jpg" data-label="College National Conference">
+              <div class="book-spine" style="--spine-color: #10b981"></div>
+              <div class="book-cover">
+                <div class="book-icon">🏛️</div>
+                <span class="book-title">National Conference</span>
+                <span class="book-issuer">Organizer</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/fullstack_workshop.jpg" data-label="Fullstack Workshop">
+              <div class="book-spine" style="--spine-color: #3b82f6"></div>
+              <div class="book-cover">
+                <div class="book-icon">💻</div>
+                <span class="book-title">Fullstack Workshop</span>
+                <span class="book-issuer">Participant</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+
+            <div class="shelf-book" data-cert="certificates/genai_workshop.jpg" data-label="Gen AI Workshop">
+              <div class="book-spine" style="--spine-color: #8b5cf6"></div>
+              <div class="book-cover">
+                <div class="book-icon">🤖</div>
+                <span class="book-title">Gen AI Workshop</span>
+                <span class="book-issuer">Participant</span>
+                <div class="book-glow"></div>
+              </div>
+            </div>
+          </div>
+          <div class="shelf-plank"></div>
+          <div class="shelf-plank-shadow"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ─────────────────────────────────────── -->
+  <section class="section section-dark contact-section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+
+        <div class="contact-left">
+          <span class="eyebrow stagger">07 — Get In Touch</span>
+          <h2 class="sec-title contact-title stagger">Let's Build<br/><em>Something</em></h2>
+          <p class="contact-intro stagger">I'm actively seeking internship opportunities for 2025. If you're working on something interesting — a product, a platform, or an idea — I'd love to be part of it.</p>
+
+          <div class="contact-items stagger">
+            <a href="mailto:kathiravanh1919@gmail.com" class="ci">
+              <div class="ci-ico" style="--c:255,107,53">✉</div>
+              <div class="ci-text">
+                <span class="ci-label">Email</span>
+                <span class="ci-val">kathiravanh1919@gmail.com</span>
+              </div>
+              <span class="ci-arrow">→</span>
+            </a>
+            <a href="tel:+917604950979" class="ci">
+              <div class="ci-ico" style="--c:79,142,247">📞</div>
+              <div class="ci-text">
+                <span class="ci-label">Phone</span>
+                <span class="ci-val">+91 7604950979</span>
+              </div>
+              <span class="ci-arrow">→</span>
+            </a>
+            <a href="https://www.linkedin.com/in/kathiravan-devendiran" target="_blank" rel="noopener" class="ci">
+              <div class="ci-ico ci-ico-in" style="--c:10,102,194">in</div>
+              <div class="ci-text">
+                <span class="ci-label">LinkedIn</span>
+                <span class="ci-val">kathiravan-devendiran</span>
+              </div>
+              <span class="ci-arrow">→</span>
+            </a>
+            <a href="https://kathiravan-d.vercel.app" target="_blank" rel="noopener" class="ci">
+              <div class="ci-ico" style="--c:0,230,118">🔗</div>
+              <div class="ci-text">
+                <span class="ci-label">Portfolio</span>
+                <span class="ci-val">kathiravan-d.vercel.app</span>
+              </div>
+              <span class="ci-arrow">→</span>
+            </a>
+            <div class="ci ci-static">
+              <div class="ci-ico" style="--c:167,139,250">📍</div>
+              <div class="ci-text">
+                <span class="ci-label">Location</span>
+                <span class="ci-val">Coimbatore, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-visual stagger">
+          <div class="cv-photo-wrap">
+            <div class="cv-glow"></div>
+            <img src="photo.png" alt="Kathiravan" class="cv-photo"/>
+          </div>
+          <div class="cv-status">
+            <div class="cv-status-dot"></div>
+            <span>Open to Work · Internships 2025</span>
+          </div>
+          <div class="cv-quick">
+            <div class="cvq"><span class="cvq-k">Role</span><span class="cvq-v">Full-Stack Intern</span></div>
+            <div class="cvq"><span class="cvq-k">Type</span><span class="cvq-v">Remote / Hybrid</span></div>
+            <div class="cvq"><span class="cvq-k">Stack</span><span class="cvq-v">Java · Web · IoT</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="footer-logo">K<span class="accent">.</span></span>
+      <span>Kathiravan Devendiran</span>
+    </div>
+    <p class="footer-mid">Built with intent, not templates.</p>
+    <p class="footer-right">© 2025</p>
+  </footer>
+
+  <!-- CERTIFICATE LIGHTBOX -->
+  <div class="cert-lightbox" id="certLightbox">
+    <div class="cert-lightbox__overlay"></div>
+    <div class="cert-lightbox__content cert-lightbox__content--split">
+      <button class="cert-lightbox__close" id="certLightboxClose" aria-label="Close lightbox">✕</button>
+      
+      <div class="cert-lightbox__pane-img">
+        <img class="cert-lightbox__img" id="certLightboxImg" src="" alt="Certificate"/>
+      </div>
+      
+      <div class="cert-lightbox__pane-info">
+        <div id="certLightboxDetails">
+          <!-- Details injected by JS -->
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- EXPERIENCE LIGHTBOX -->
+  <div class="exp-lightbox" id="expLightbox">
+    <div class="exp-lightbox-overlay" onclick="closeExpLightbox()"></div>
+    <div class="exp-lightbox-content">
+      <button class="exp-lightbox-close" onclick="closeExpLightbox()">✕</button>
+      <div id="expLightboxBody"></div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

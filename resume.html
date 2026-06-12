@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kathiravan Devendiran — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --font-fh: 'Space Grotesk', sans-serif;
+      --font-fb: 'Outfit', sans-serif;
+      --text-dark: #1f2937;
+      --text-muted: #4b5563;
+      --text-light: #6b7280;
+      --bg-header: #f2f3f5;
+      --bg-bar: #e5e7eb;
+      --fill-bar: #374151;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-fb);
+      background: #f3f4f6;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: center;
+      padding: 2.5rem 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #ffffff;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header block */
+    .header {
+      background: var(--bg-header);
+      width: 100%;
+      height: 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 2px solid #374151;
+    }
+
+    .name {
+      font-family: var(--font-fh);
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: #1f2937;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-family: var(--font-fh);
+      font-size: 1.0rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-top: 0.35rem;
+    }
+
+    /* Main two-column container */
+    .main-content {
+      display: flex;
+      flex: 1;
+      padding: 1.8rem 2.2rem;
+      gap: 2.2rem;
+      overflow: hidden;
+    }
+
+    /* Sidebar Column (Left) */
+    .left-col {
+      width: 35%;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+      border-right: 1px solid #e5e7eb;
+      padding-right: 1.2rem;
+    }
+
+    /* Primary Column (Right) */
+    .right-col {
+      width: 65%;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+
+    /* Section Title Layout */
+    .section-title {
+      font-family: var(--font-fh);
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #111827;
+      margin-bottom: 0.6rem;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 0.25rem;
+    }
+
+    /* Contact Links */
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .contact-item a {
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.2s;
+    }
+    .contact-item a:hover {
+      color: #000;
+    }
+    .contact-icon {
+      width: 15px;
+      height: 15px;
+      fill: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    /* Education Items */
+    .edu-item {
+      margin-bottom: 0.6rem;
+    }
+    .edu-item:last-child {
+      margin-bottom: 0;
+    }
+    .edu-inst {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 0.2rem;
+      line-height: 1.3;
+    }
+    .edu-detail {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.1rem;
+      line-height: 1.4;
+    }
+
+    /* Progress bars for skills */
+    .skill-bar-item {
+      margin-bottom: 0.5rem;
+    }
+    .skill-name-wrap {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+    .skill-track {
+      width: 100%;
+      height: 5px;
+      background: var(--bg-bar);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .skill-fill {
+      height: 100%;
+      background: var(--fill-bar);
+      border-radius: 2px;
+    }
+
+    /* About Section */
+    .about-text {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* Experience / Projects */
+    .job-item, .proj-item {
+      margin-bottom: 0.6rem;
+    }
+    .job-item:last-child, .proj-item:last-child {
+      margin-bottom: 0;
+    }
+    .job-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 0.1rem;
+    }
+    .job-company, .proj-tech {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-light);
+      margin-bottom: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .bullet-list {
+      list-style-type: square;
+      padding-left: 1.1rem;
+      margin-top: 0.15rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .bullet-list li {
+      margin-bottom: 0.15rem;
+    }
+
+    /* Languages styling */
+    .lang-list {
+      list-style: none;
+      display: flex;
+      gap: 1.8rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .lang-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .lang-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--fill-bar);
+    }
+
+    /* Footer block */
+    .footer-block {
+      background: var(--bg-header);
+      width: 100%;
+      height: 25px;
+      margin-top: auto;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    /* Browser View Extra Elements */
+    .actions-bar {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      display: flex;
+      gap: 1rem;
+    }
+    .btn-action {
+      background: #374151;
+      color: #fff;
+      border: none;
+      padding: 0.4rem 1rem;
+      font-size: 0.8rem;
+      font-family: var(--font-fb);
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background 0.2s;
+    }
+    .btn-action:hover {
+      background: #1f2937;
+    }
+
+    /* Print styles overrides */
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+        margin: 0;
+      }
+      .actions-bar {
+        display: none;
+      }
+      .page {
+        box-shadow: none;
+        width: 210mm;
+        height: 297mm;
+        page-break-after: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="page">
+    <!-- Action bar visible only in browser view -->
+    <div class="actions-bar">
+      <button class="btn-action" onclick="window.print()">
+        <svg style="width:14px; height:14px; fill:currentColor" viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+        Print / Save PDF
+      </button>
+    </div>
+
+    <!-- Header Block -->
+    <header class="header">
+      <h1 class="name">Kathiravan Devendiran</h1>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      
+      <!-- Left Column -->
+      <aside class="left-col">
+        
+        <!-- Contact Section -->
+        <section>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+              </svg>
+              <span>+91 7604950979</span>
+            </li>
+            <li class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+              <span>Coimbatore, Tamil Nadu</span>
+            </li>
+            <li class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <a href="https://linkedin.com/in/kathiravan-devendiran" target="_blank">linkedin.com/in/kathiravan-devendiran</a>
+            </li>
+            <li class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+              <a href="mailto:kathiravanh1919@gmail.com">kathiravanh1919@gmail.com</a>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Education Section -->
+        <section>
+          <h2 class="section-title">Education</h2>
+          <div class="edu-item">
+            <h3 class="edu-inst">Dhanalakshmi Srinivasan College of Engineering</h3>
+            <p class="edu-detail">B.E. — Computer Science &amp; Engineering</p>
+            <p class="edu-detail">Batch: 2024 - 2028</p>
+            <p class="edu-detail">CGPA: Pursuing (Java Core, DSA, Algorithms)</p>
+          </div>
+          <div class="edu-item">
+            <h3 class="edu-inst">Velammal Residential Campus</h3>
+            <p class="edu-detail">HSC (12th Grade) — 68%</p>
+            <p class="edu-detail">Ladanendal</p>
+          </div>
+          <div class="edu-item">
+            <h3 class="edu-inst">Mount Litera Zee School</h3>
+            <p class="edu-detail">SSLC (10th Grade) — 79.2%</p>
+            <p class="edu-detail">Sivagangai</p>
+          </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section>
+          <h2 class="section-title">Skills</h2>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Java</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 85%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>HTML / CSS</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 85%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>JavaScript</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Figma (UI/UX)</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 75%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Python</span>
+              <span>70%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 70%"></div></div>
+          </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section>
+          <h2 class="section-title">Expertise</h2>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Web Development</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 85%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Embedded Systems &amp; IoT</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Cybersecurity</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 75%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-name-wrap">
+              <span>Event Organization</span>
+              <span>70%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" style="width: 70%"></div></div>
+          </div>
+        </section>
+
+      </aside>
+
+      <!-- Right Column -->
+      <main class="right-col">
+        
+        <!-- About Me Section -->
+        <section>
+          <h2 class="section-title">About Me</h2>
+          <p class="about-text">
+            I am a motivated B.E. Computer Science &amp; Engineering student and aspiring Full-Stack Developer with hands-on experience in Java, Web Design, and Internet of Things (IoT). I bridge clean front-end layout configurations with functional back-end logical flows, engineering connected solutions from sensor telemetry dashboards to modern web systems.
+          </p>
+        </section>
+
+        <!-- Internship Section -->
+        <section>
+          <h2 class="section-title">Internships</h2>
+          <div class="job-item">
+            <h3 class="job-title">Fullstack Developer Intern</h3>
+            <p class="job-company">OneYes InfoTech Solutions · May 2026 – Jun 2026</p>
+            <ul class="bullet-list">
+              <li>Worked onsite to gain intensive, hands-on experience in full-stack web development.</li>
+              <li>Collaborated on building, troubleshooting, and deploying end-to-end features under mentor review.</li>
+            </ul>
+          </div>
+          <div class="job-item">
+            <h3 class="job-title">Web Developer Intern</h3>
+            <p class="job-company">OneYes InfoTech Solutions (via Thozhil Platform) · July 2025</p>
+            <ul class="bullet-list">
+              <li>Designed and built a responsive UI for a Restaurant POS system based on Figma wireframes.</li>
+              <li>Engineered components using HTML5, CSS3, and JavaScript, meeting front-end code standard guidelines.</li>
+            </ul>
+          </div>
+          <div class="job-item">
+            <h3 class="job-title">Internet of Things Intern</h3>
+            <p class="job-company">Corizo Edutech × Robokits × Mood Indigo (IIT Bombay) · Sep 2024 – Oct 2024</p>
+            <ul class="bullet-list">
+              <li>Explored embedded systems, sensor interfaces, and automated scripting pipelines using Python.</li>
+              <li>Earned four professional technology certifications in collaboration withRobokits and Robosapiens.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section>
+          <h2 class="section-title">Projects</h2>
+          <div class="proj-item">
+            <h3 class="proj-title">Agrow Ecosystem</h3>
+            <p class="proj-tech">Tech Tools Used: HTML5, CSS3, JavaScript, Python, Vercel</p>
+            <ul class="bullet-list">
+              <li>An agricultural IoT telemetry dashboard showing live soil moisture and temperature data alongside weekly crop health analytics.</li>
+            </ul>
+          </div>
+          <div class="proj-item">
+            <h3 class="proj-title">Portfolio Builder</h3>
+            <p class="proj-tech">Tech Tools Used: HTML5, CSS3, JavaScript, Figma</p>
+            <ul class="bullet-list">
+              <li>An interactive builder utility enabling non-technical users to customize personal portfolios with drag-and-drop and live previews.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section>
+          <h2 class="section-title">Languages</h2>
+          <ul class="lang-list">
+            <li class="lang-item"><span class="lang-dot"></span> English</li>
+            <li class="lang-item"><span class="lang-dot"></span> Tamil</li>
+          </ul>
+        </section>
+
+      </main>
+
+    </div>
+
+    <!-- Footer Block -->
+    <div class="footer-block"></div>
+
+  </div>
+
+</body>
+</html>
